@@ -1,0 +1,14 @@
+{
+  "dictionaries": [
+    {
+      "id": "en-1",
+      "name": "English",
+      "about": "Meanings in English",
+      "credit": "WordNet 3.0, Princeton University",
+      "url": "https://github.com/anivimorthala/Leaflight/releases/download/dict-en-1/leaflight-en-1.txt.gz",
+      "bytes": 2822205,
+      "sha256": "e38d42dfbb58ae9bff78e96cc265fb0448c31045f1eb5672bc983e2e79a54b1e",
+      "words": 86636
+    }
+  ]
+}
