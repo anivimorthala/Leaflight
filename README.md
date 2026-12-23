@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/anivimorthala/Leaflight/releases/latest"><img src="images/download.png" alt="Download for Android" height="56"></a>
+  <a href="https://github.com/anivimorthala/Leaflight/releases/download/v0.1.0/Leaflight-v0.1.0.apk"><img src="images/download.png" alt="Download for Android" height="56"></a>
 </p>
 
 <p align="center">
@@ -36,11 +36,11 @@
 
 ## Install
 
-1. [Download the latest version](https://github.com/anivimorthala/Leaflight/releases/latest). Choose the file ending in `.apk`.
+1. [Download Leaflight](https://github.com/anivimorthala/Leaflight/releases/download/v0.1.0/Leaflight-v0.1.0.apk). The download starts straight away.
 2. Open it on your phone or tablet, and allow the install if Android asks.
 3. Tap **Open PDF** and start reading.
 
-It needs a 64-bit device, which covers nearly all recent ones. Each release lists a SHA-256 checksum if you want to verify your download.
+It needs a 64-bit device, which covers nearly all recent ones. Each [release](https://github.com/anivimorthala/Leaflight/releases) lists a SHA-256 checksum if you want to verify your download.
 
 This is an early version. Scanned pages can be viewed, but meanings, highlights and Read mode need a PDF with text. PDFs locked with a password can't be opened yet.
 
