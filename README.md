@@ -15,7 +15,7 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top"><img src="images/library.png" alt="The library, with covers and reading progress" width="250"><br><b>Your library</b><br>Every PDF you open, with your place kept.</td>
-    <td width="50%" align="center" valign="top"><img src="images/meaning.png" alt="A tapped word with its meaning in a card under the page" width="250"><br><b>Tap for a meaning</b><br>Offline, online, or in your own words.</td>
+    <td width="50%" align="center" valign="top"><img src="images/meaning.png" alt="A chosen word with its meaning in a card under the page" width="250"><br><b>Hold a word for its meaning</b><br>Offline, online, or in your own words.</td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top"><img src="images/readmode.png" alt="Read mode on warm paper with highlighted words" width="250"><br><b>Read mode</b><br>Turns a page into a book, with 5 papers and 4 fonts.</td>
@@ -30,6 +30,8 @@
 - **Made for tablets too.** Two pages side by side, with meanings and notes in a panel beside them.
 - **Change devices easily.** Copy your PDFs, highlights and words with a QR code over Wi-Fi, or with a backup file.
 - **Dictionaries are optional.** The English one is a 2.8 MB download inside the app, and then works offline.
+- **Finds your PDFs.** See every PDF on your device in one list, if you allow it.
+- **Stays up to date.** The app tells you when a new version is out, and you can pause and resume the download.
 - **Works with your other apps.** Open or share a PDF from your files, chat or email straight into Leaflight.
 
 ## Install
@@ -48,9 +50,11 @@ Your PDFs stay on your device. There are no ads, analytics or tracking.
 
 | Permission | Used only for |
 |---|---|
-| **Internet** | Downloading a dictionary, looking up a word on Wiktionary when you ask, and copying to your other device |
+| **Internet** | Checking for app updates, downloading a dictionary, looking up a word on Wiktionary when you ask, and copying to your other device |
 | **Camera** | Scanning the QR code of your other device. Android asks you first |
 | **Network status** | Asking before it uses mobile data |
+| **All files access** | Listing the PDFs on your device. Off until you turn it on, and you can choose files without it |
+| **Install unknown apps** | Installing a Leaflight update you downloaded in the app. Android asks you first |
 
 **Google** opens your search app or browser with the text you chose. If Android backup is on, it may include your highlights, notes, saved words, book titles and settings, but never the PDFs. Read the full [privacy policy](PRIVACY.md).
 

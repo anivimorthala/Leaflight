@@ -13,6 +13,8 @@ All four are under the SIL Open Font License 1.1.
 | Figtree | Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree) | [OFL-1.1-Figtree.txt](LICENSES/OFL-1.1-Figtree.txt) |
 | Atkinson Hyperlegible | Copyright 2020 Braille Institute of America, Inc. | [OFL-1.1-AtkinsonHyperlegible.txt](LICENSES/OFL-1.1-AtkinsonHyperlegible.txt) |
 
+Literata and Figtree are included in two fixed weights, made from the original variable fonts. Lora is unchanged.
+
 ## Dictionary
 
 WordNet 3.0 Copyright 2006 by Princeton University. All rights reserved. The Leaflight dictionary is a simplified version with some everyday words added. Licence: [WordNet-3.0.txt](LICENSES/WordNet-3.0.txt).
