@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1
+
+- Read mode gets a book ready only once. After that it opens right away, on the page where you left it.
+- The first time is quicker too, because the text is prepared while you look at the pages
+- The message about your highlights, shown when you open a book, leaves after 2 seconds
+
 ## 0.1.0
 
 The first version.

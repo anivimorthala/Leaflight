@@ -1,6 +1,6 @@
 # Privacy policy
 
-For the Leaflight app on Android. Last updated 23 December 2026.
+For the Leaflight app on Android. Last updated 24 December 2026.
 
 **Leaflight has no account, ads, analytics or tracking. Its developer does not receive your PDFs, highlights, notes or words.**
 
@@ -9,6 +9,7 @@ For the Leaflight app on Android. Last updated 23 December 2026.
 - Your PDFs. If another app shares a PDF that Leaflight can't keep access to, Leaflight saves a private copy in its own storage.
 - Your highlights, notes, bookmarks, saved words, reading place and settings.
 - Meanings you looked up online, so they work offline the next time.
+- The text of books you open, kept in the app's private storage so Read mode opens quickly. It is not part of backups, and is deleted after you remove the book.
 
 ## What leaves your device, and when
 
