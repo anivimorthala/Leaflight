@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/anivimorthala/Leaflight/releases/download/v0.1.0/Leaflight-v0.1.0.apk"><img src="images/download.png" alt="Download for Android" height="56"></a>
+  <a href="https://github.com/anivimorthala/Leaflight/releases/download/v0.1.1/Leaflight-v0.1.1.apk"><img src="images/download.png" alt="Download for Android" height="56"></a>
 </p>
 
 <p align="center">
@@ -36,7 +36,7 @@
 
 ## Install
 
-1. [Download Leaflight](https://github.com/anivimorthala/Leaflight/releases/download/v0.1.0/Leaflight-v0.1.0.apk). The download starts straight away.
+1. [Download Leaflight](https://github.com/anivimorthala/Leaflight/releases/download/v0.1.1/Leaflight-v0.1.1.apk). The download starts straight away.
 2. Open it on your phone or tablet, and allow the install if Android asks.
 3. Tap **Open PDF** and start reading.
 
